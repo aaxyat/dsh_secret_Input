@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Secure input",
+    "description": "Uses a compact masked dialog for API keys, passwords and private keys without showing the value to the model. By default the Host performs the requested HTTP header send or command once and deletes the value from Host memory immediately. An optional checkbox remembers it for 10 minutes in Host memory, scoped to the requesting session; nothing is persisted. Remembered HTTP use is limited to origins approved at entry. Commands using remembered values still need approval, and any approved process can save or transmit the secret; returned output masks exact literal values only. Disabling the plugin zeroes remembered leases and removes the tool."
+  }
+}

@@ -1,0 +1,3 @@
+- insert:
+    - id: secure-input
+      name: '@local/secure-input'

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <defs>
+    <linearGradient id="si-shield-grad-9f3a" x1="7" y1="5" x2="29" y2="31" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3B82C4"/>
+      <stop offset="1" stop-color="#1D5F8A"/>
+    </linearGradient>
+  </defs>
+  <path d="M18 4.5L28.5 8.7V17.4C28.5 23.6 24.4 28.9 18 31.5C11.6 28.9 7.5 23.6 7.5 17.4V8.7L18 4.5Z" fill="url(#si-shield-grad-9f3a)"/>
+  <path d="M18 6.7L26.4 10V17.4C26.4 22.5 23.2 26.8 18 29.1C12.8 26.8 9.6 22.5 9.6 17.4V10L18 6.7Z" stroke="#CFE6F7" stroke-width="1.1" stroke-linejoin="round"/>
+  <circle cx="18" cy="15.3" r="3.3" fill="#F2F8FC"/>
+  <path d="M18 18.2V23.4" stroke="#F2F8FC" stroke-width="2.1" stroke-linecap="round"/>
+</svg>
